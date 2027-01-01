@@ -12,6 +12,15 @@ I like building systems that people can check. Three questions have guided my re
 
 Explore my original coursework implementations of [BM25 and Word2Vec search](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/news-search/news_search_app.py), [semantic search](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/semantic-search/streamlit_search_app.py) and [RAG with citation checks](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/news-rag/rag_pipeline.py).
 
+## Group work at UChicago
+
+These four projects were team efforts. The results reflect our collective work.
+
+- [Retail coupons and incremental spending](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/coupon-causality/README.md)
+- [Chicago 311 resolution times](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/chicago-311/README.md)
+- [107-class image classification](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/image-classification/README.md)
+- [Street-level geolocation and synthetic image detection](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/streetview-geolocation/README.md)
+
 ## Public projects
 
 - [Pricing optimization](https://github.com/VictorCheng315/pricing-optimization-oj) — Estimate orange juice demand and explore how promotions affect pricing decisions.
