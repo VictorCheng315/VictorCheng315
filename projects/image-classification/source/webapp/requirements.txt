@@ -1,0 +1,6 @@
+streamlit>=1.40
+onnxruntime>=1.20
+numpy
+pillow
+pandas
+matplotlib

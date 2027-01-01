@@ -1,0 +1,18 @@
+# Python 3.11+. Install the PyTorch build that matches your GPU first: https://pytorch.org/get-started/locally/
+torch
+torchvision
+transformers
+diffusers
+accelerate
+huggingface_hub
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+opencv-python
+matplotlib
+requests
+nbformat
+nbconvert
+ipython
