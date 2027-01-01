@@ -8,6 +8,10 @@ I like building systems that people can check. Three questions have guided my re
 - **Does retrieval make answers more trustworthy?** In a financial news project, our team compared Flan-T5 with and without retrieved articles. Answer faithfulness rose from 0.00 to 0.98 on our benchmark, an improvement that ROUGE-L missed.
 - **When does a map need an update?** In a four-person UChicago capstone with HERE Technologies, we screened GPS traces from 1.9 million trips in Munich. Our pipeline avoided 86% of re-clustering runs while detecting 56% of verified closures and 75% of new lanes.
 
+## [NLP project source code](https://github.com/VictorCheng315/VictorCheng315/tree/main/projects)
+
+Explore my original coursework implementations of [BM25 and Word2Vec search](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/news-search/news_search_app.py), [semantic search](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/semantic-search/streamlit_search_app.py) and [RAG with citation checks](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/news-rag/rag_pipeline.py).
+
 ## Public projects
 
 - [Pricing optimization](https://github.com/VictorCheng315/pricing-optimization-oj) — Estimate orange juice demand and explore how promotions affect pricing decisions.
