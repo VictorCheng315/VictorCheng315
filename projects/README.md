@@ -2,7 +2,9 @@
 
 ## Group work at UChicago
 
-These four projects were team efforts. The results reflect our collective work.
+These five projects were team efforts. The results reflect our collective work.
+
+- [When does a lane map need an update?](https://github.com/VictorCheng315/VictorCheng315/tree/main/projects/map-change-detection) (industry capstone overview)
 
 - [Retail coupons and incremental spending](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/coupon-causality/README.md)
 - [Chicago 311 resolution times](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/chicago-311/README.md)
@@ -24,3 +26,4 @@ Explore BGE embeddings and Qdrant vector retrieval. Supply train.csv and test.cs
 ### [Retrieval and answer evaluation](news-rag/rag_pipeline.py)
 
 This module exposes retrieval, generation, citation checks and faithfulness evaluation. Compare generate_without_rag with rag_answer using the same question. Supply data/scraped_news.csv with article_id, title and text. Install numpy, pandas, langchain-text-splitters, qdrant-client and sentence-transformers. Start local Ollama with phi3:mini available. Import rag_pipeline from Python. This is a library, not the original notebook or a hosted service.
+
