@@ -4,7 +4,7 @@ I recently earned my M.S. in Applied Data Science at the University of Chicago. 
 
 I like building systems that people can check. Three questions have guided my recent work:
 
-- **[When does a lane map need an update?](https://github.com/VictorCheng315/VictorCheng315/tree/main/projects/map-change-detection)** In a UChicago industry capstone, our team studied how to reduce map processing costs while tracking missed road changes.
+- **[When does a lane map need an update?](https://github.com/VictorCheng315/VictorCheng315/tree/main/projects/map-change-detection)** In a University of Chicago capstone with HERE Technologies, our team studied how to reduce map processing costs while tracking missed road changes.
 
 - **When should an agent ask for approval?** I built a text-to-SQL agent with AWS Strands Agents and MCP, experimented with human approval steps, and used mem0 to retain context across sessions.
 - **Does retrieval make answers more trustworthy?** In a financial news project, our team compared Flan-T5 with and without retrieved articles. Answer faithfulness rose from 0.00 to 0.98 on our benchmark, an improvement that ROUGE-L missed.
