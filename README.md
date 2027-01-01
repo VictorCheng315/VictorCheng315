@@ -1,6 +1,22 @@
 # Hi, I'm Bowen (Victor) Cheng
 
-I am a data scientist currently completing my Master's at the University of Chicago. My focus is on bridging the gap between theoretical AI models and practical, production-ready applications. Whether I'm building robust analytical pipelines using Python and R, fine-tuning LLMs, or exploring agentic AI frameworks, I thrive on developing intelligent systems that solve complex, real-world problems. I am actively seeking roles where I can leverage my strong foundation in data science to drive strategic business impact.
+I recently earned my M.S. in Applied Data Science at the University of Chicago. I'm looking for early-career roles in applied AI, machine learning, and data science.
+
+I like building systems that people can check. Three questions have guided my recent work:
+
+- **When should an agent ask for approval?** I built a text-to-SQL agent with AWS Strands Agents and MCP, experimented with human approval steps, and used mem0 to retain context across sessions.
+- **Does retrieval make answers more trustworthy?** In a financial news project, our team compared Flan-T5 with and without retrieved articles. Answer faithfulness rose from 0.00 to 0.98 on our benchmark, an improvement that ROUGE-L missed.
+- **When does a map need an update?** In a four-person UChicago capstone with HERE Technologies, we screened GPS traces from 1.9 million trips in Munich. Our pipeline avoided 86% of re-clustering runs while detecting 56% of verified closures and 75% of new lanes.
+
+## Public projects
+
+- [Pricing optimization](https://github.com/VictorCheng315/pricing-optimization-oj) — Estimate orange juice demand and explore how promotions affect pricing decisions.
+- [Customer churn and lifetime value](https://github.com/VictorCheng315/customer-churn-ltv-analysis) — Use transaction histories to define churn and measure revenue concentration.
+- [Austin animal shelter](https://github.com/VictorCheng315/austin-animal-shelter-analysis) — Explore intake and outcome records to understand shelter operations.
+
+## Tools
+
+Python, SQL, R, PySpark, PyTorch, scikit-learn, Hugging Face Transformers, Git
 
 ## Connect
 - [LinkedIn](https://www.linkedin.com/in/bowen-cheng-175393244)
