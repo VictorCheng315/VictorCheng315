@@ -1,4 +1,15 @@
-# News search, retrieval and question answering
+# Selected projects
+
+## Group work at UChicago
+
+These four projects were team efforts. The results reflect our collective work.
+
+- [Retail coupons and incremental spending](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/coupon-causality/README.md)
+- [Chicago 311 resolution times](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/chicago-311/README.md)
+- [107-class image classification](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/image-classification/README.md)
+- [Street-level geolocation and synthetic image detection](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/streetview-geolocation/README.md)
+
+## News search, retrieval and question answering
 
 Selected original Python files from my UChicago NLP coursework. This index was prepared with AI assistance. The source files are unchanged. Course prompts, notebooks, article datasets and model weights are excluded. Supply your own licensed data. Run commands from the corresponding subdirectory in a separate Python environment.
 
