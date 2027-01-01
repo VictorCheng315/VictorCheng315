@@ -4,7 +4,7 @@
 
 These five projects were team efforts. The results reflect our collective work.
 
-- [When does a lane map need an update?](https://github.com/VictorCheng315/VictorCheng315/tree/main/projects/map-change-detection) (industry capstone overview)
+- [When does a lane map need an update?](https://github.com/VictorCheng315/VictorCheng315/tree/main/projects/map-change-detection) (University of Chicago × HERE Technologies)
 
 - [Retail coupons and incremental spending](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/coupon-causality/README.md)
 - [Chicago 311 resolution times](https://github.com/VictorCheng315/VictorCheng315/blob/main/projects/chicago-311/README.md)
