@@ -1,6 +1,6 @@
 # When should a lane map be refreshed?
 
-**University of Chicago | Applied Data Science industry capstone | Group work**
+**University of Chicago × HERE Technologies | Applied Data Science industry capstone | Group work**
 
 Our team studied how to prioritize map updates when reprocessing every road segment is expensive. The central question was how much work a screening step can save while still catching important changes.
 
